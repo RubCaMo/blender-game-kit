@@ -11,6 +11,8 @@ change later ("raise the arm more" = edit a number and rebuild). Hand edits in t
 for exploring but are lost on the next rebuild unless moved into the script.
 
 Library: `scripts/rigkit.py` (import, decimate, armature, weights, keying helpers, clips).
+For a spell-casting character, name the bones as in `blender-bone-vfx/references/caster-template.md`
+and get the whole combat clip set from `castkit` instead of keying it by hand.
 Copy `scripts/` next to the build script (or add it to `sys.path`) so the project doesn't depend on
 where the skill is installed.
 

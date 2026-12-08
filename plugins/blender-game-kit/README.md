@@ -6,7 +6,7 @@ character with Blender scripts — no manual rigging or keyframing.
 | Skill | What it does |
 |---|---|
 | `blender-rig-and-animate` | Measure the mesh, place bones, proximity skin weights (work on AI-generated meshes where auto-weights fail), game animation clips, finger grips, contact-sheet verification, and a one-click animation panel inside Blender. |
-| `blender-bone-vfx` | Spell beams, lightning, vortices, glowing orbs and spark particles as bone-driven meshes, so the effect lives in the animation clip and exports to the game engine. Emissive materials, bloom and driven lights for Blender renders. |
+| `blender-bone-vfx` | Spell beams, lightning, vortices, glowing orbs, sparks, smoke, shields, death cracks and ash as bone-driven meshes, so the effect lives in the animation clip and exports to the game engine. Emissive materials, bloom and driven lights for Blender renders. Includes **castkit**, a caster template: one config → effects + 13 game clips + a projectile, recolourable per character. |
 | `blender-unity-export` | Config-driven FBX export for Unity (one FBX per character, real scale, Unity axes, embedded textures, triangle budget) and a verifier that re-imports the FBX and renders it. |
 
 Claude picks the right skill from what you ask ("rig this GLB", "make him cast a green lightning
@@ -31,7 +31,7 @@ Or copy a skill folder from `skills/` into `~/.claude/skills/` (all projects) or
 
 ```python
 import sys; sys.path.insert(0, "skills/blender-rig-and-animate/scripts"); import rigkit as rk
-sys.path.insert(0, "skills/blender-bone-vfx/scripts"); import vfxkit as vfx
+sys.path.insert(0, "skills/blender-bone-vfx/scripts"); import vfxkit as vfx; import castkit as ck
 ```
 Command-line tools:
 - `inspect_model.py`

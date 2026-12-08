@@ -1,6 +1,6 @@
 {
   "name": "blender-game-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skills for turning imported 3D models into game characters with Blender scripts: rigging and proximity skinning, game animation clips, bone-driven spell VFX (beams, lightning, vortices, sparks) and verified FBX export to Unity.",
   "author": {
     "name": "Rubén Calle Molina"

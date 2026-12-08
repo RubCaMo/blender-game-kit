@@ -1,6 +1,6 @@
 ---
 name: blender-bone-vfx
-description: Build game-ready magic and energy effects for an animated Blender character — spell beams, lightning arcs, swirling vortices, glowing orbs, spark particles, smoke wisps — as meshes driven by armature bones so they live inside the character's animation clips and export to Unity/Unreal in the FBX. Also adds Blender-only polish (emissive materials, bloom, green/coloured lights that follow the spell). Use this whenever someone wants a character to cast a spell, shoot a beam or lightning, show an aura/swirl/charge-up, add particles or glow to an animation, or make an effect "more realistic / like the movie", even if they only show a reference image.
+description: Build game-ready magic and energy effects for an animated Blender character — spell beams, lightning arcs, swirling vortices, glowing orbs, spark particles, smoke, energy shields, death cracks and ash, projectiles — as meshes driven by armature bones so they live inside the character's animation clips and export to Unity/Unreal in the FBX. Also adds Blender-only polish (emissive materials, bloom, green/coloured lights that follow the spell). Use this whenever someone wants a character to cast a spell, shoot a beam or lightning, show an aura/swirl/charge-up, add particles or glow to an animation, or make an effect "more realistic / like the movie", even if they only show a reference image. Also use it to give a new mage/caster character the full ready-made combat clip set (idle, cast, beam, throw + projectile, shield, vanish/appear, hit, die) with the caster template.
 ---
 
 # Bone-driven VFX for character animations
@@ -19,6 +19,13 @@ Why this design: bone animation is the one thing every engine imports from FBX i
 Blender particle systems, geometry nodes and shader animation do **not** export, so a spell built
 with them would only exist in Blender. Here the spell plays wherever the clip plays, synced to the
 body for free.
+
+**New caster character? Start from the template.** `scripts/castkit.py` builds every effect plus
+13 game clips (idle, cast, float, vortex+beam, command, throw + projectile rig, shield up/hold/hit,
+vanish, appear, hit, die) from one `Spec` of measurements, names and colour — the same clip set for
+every character, so one Unity Animator Controller fits all. Read `references/caster-template.md`
+and only hand-write what is unique to the character. The rest of this file explains the building
+blocks, for custom effects.
 
 Library: `scripts/vfxkit.py` (materials, MeshBuilder, lightning paths, vortex arms, aiming,
 flicker, particle bursts, driven lights, bloom). Works with `rigkit` from `blender-rig-and-animate`
