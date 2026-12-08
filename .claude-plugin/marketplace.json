@@ -1,0 +1,14 @@
+{
+  "name": "blender-game-kit",
+  "description": "Claude skills for making game characters in Blender by script: rig, animate, spell VFX, Unity export.",
+  "owner": {
+    "name": "Rubén Calle Molina"
+  },
+  "plugins": [
+    {
+      "name": "blender-game-kit",
+      "source": "./plugins/blender-game-kit",
+      "description": "Rig, animate, add spell VFX and export Blender characters to Unity, all by script."
+    }
+  ]
+}
